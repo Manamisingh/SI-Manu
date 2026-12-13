@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manamisingh.github.io/SI-Manu/sitemap.xml
