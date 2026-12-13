@@ -50,7 +50,10 @@
     <header class="sticky top-0 z-40 bg-white-bg border-b border-outline-subtle">
       <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
         <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-soft-sky-blue rounded-sm">
-          <img src="./images/DPSIMANU.png" alt="Manu Chaudhary" class="w-9 h-9 rounded-md object-contain border border-champagne-gold shrink-0">
+          <picture class="contents">
+            <source srcset="./images/DPSIMANU-48.webp 48w, ./images/DPSIMANU.webp 96w" sizes="36px" type="image/webp">
+            <img src="./images/DPSIMANU-fallback.png" alt="Manu Chaudhary" width="96" height="96" class="w-9 h-9 rounded-md object-contain border border-champagne-gold shrink-0" decoding="async">
+          </picture>
           <span class="font-headline text-title-lg text-deep-blue-text whitespace-nowrap" data-design-text-token="title-lg">Manu Chaudhary</span>
         </a>
 
@@ -143,7 +146,10 @@
               <div class="relative w-full max-w-sm">
                 <div class="rounded-xl bg-white-bg p-gutter-sm border border-outline-subtle soft-card-shadow">
                   <div class="rounded-lg overflow-hidden border border-champagne-gold/40 aspect-[3/4] bg-light-blue">
-                    <img src="./images/DP SI MANU.jpeg" alt="Manu Chaudhary in Delhi Police ceremonial uniform" class="w-full h-full object-cover object-top brightness-[1.02] contrast-[1.04]" loading="eager" fetchpriority="high" decoding="async">
+                    <picture class="contents">
+                      <source srcset="./images/DP-SI-MANU-384.webp 384w, ./images/DP-SI-MANU.webp 768w" sizes="(min-width: 1024px) 384px, calc(100vw - 48px)" type="image/webp">
+                      <img src="./images/DP-SI-MANU-fallback.jpg" alt="Manu Chaudhary in Delhi Police ceremonial uniform" width="768" height="1179" class="w-full h-full object-cover object-top brightness-[1.02] contrast-[1.04]" loading="eager" fetchpriority="high" decoding="async">
+                    </picture>
                   </div>
                 </div>
                 <div class="mt-gutter-sm flex items-center justify-between px-gutter-sm">
@@ -164,7 +170,10 @@
             <div class="lg:col-span-5">
               <div class="rounded-xl bg-primary-bg p-gutter-sm border border-outline-subtle soft-card-shadow">
                 <div class="rounded-lg overflow-hidden border border-outline-subtle aspect-[3/4] bg-light-blue">
-                  <img src="./images/SI MANU.jpeg" alt="Manu Chaudhary standing beside a Delhi Police vehicle" class="w-full h-full object-cover object-[68%_50%] brightness-[1.02] contrast-[1.03]" loading="lazy" decoding="async">
+                  <picture class="contents">
+                    <source srcset="./images/SI-MANU-384.webp 384w, ./images/SI-MANU.webp 768w" sizes="(min-width: 1024px) 384px, calc(100vw - 48px)" type="image/webp">
+                    <img src="./images/SI-MANU-fallback.jpg" alt="Manu Chaudhary standing beside a Delhi Police vehicle" width="768" height="921" class="w-full h-full object-cover object-[68%_50%] brightness-[1.02] contrast-[1.03]" loading="lazy" decoding="async">
+                  </picture>
                 </div>
               </div>
             </div>
