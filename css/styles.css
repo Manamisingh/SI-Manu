@@ -1,0 +1,38 @@
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.soft-card-shadow {
+  box-shadow: 0 10px 30px -12px rgba(30, 53, 47, 0.08);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #FAF9F6 0%, #ECF3EE 55%, #FFFFFF 100%);
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 450ms cubic-bezier(0.22, 1, 0.36, 1), transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-section {
+    transition: none;
+  }
+}
